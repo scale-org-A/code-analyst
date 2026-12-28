@@ -1,0 +1,16 @@
+		{
+			"key": "javascript",
+			"name": "SonarJS",
+			"description": "Code Analyzer for JavaScript",
+			"version": "6.2.1 (build 12157)",
+			"license": "GNU LGPL 3",
+			"organizationName": "SonarSource and Eriks Nukis",
+			"editionBundled": false,
+			"homepageUrl": "http://redirect.sonarsource.com/plugins/javascript.html",
+			"issueTrackerUrl": "https://github.com/SonarSource/sonar-javascript/issues",
+			"implementationBuild": "3444def97744d3b811822b3a4bca74798de3ded1",
+			"updatedAt": 1598316730977,
+			"filename": "sonar-javascript-plugin-6.2.1.12157.jar",
+			"sonarLintSupported": true,
+			"hash": "52f5340dd05620cd162e2b9a45a57124"
+		}

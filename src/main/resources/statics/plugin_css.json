@@ -1,0 +1,17 @@
+		{
+            "key": "cssfamily",
+            "name": "SonarCSS",
+            "description": "Code Analyzer for CSS",
+            "version": "1.2 (build 1325)",
+            "license": "GNU LGPL 3",
+            "organizationName": "SonarSource",
+            "organizationUrl": "http://www.sonarsource.com",
+            "editionBundled": false,
+            "homepageUrl": "http://redirect.sonarsource.com/plugins/css.html",
+            "issueTrackerUrl": "https://github.com/SonarSource/sonar-css/issues",
+            "implementationBuild": "8dc9fe17b6230c20715d3b4cb34e0b6d02151afd",
+            "updatedAt": 1598316730977,
+            "filename": "sonar-css-plugin-1.2.0.1325.jar",
+            "sonarLintSupported": false,
+            "hash": "26232e683c1debb38b15b6a4f0801e21"
+        }

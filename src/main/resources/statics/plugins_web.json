@@ -1,0 +1,53 @@
+{
+	"plugins": [
+		{
+			"key": "javascript",
+			"name": "SonarJS",
+			"description": "Code Analyzer for JavaScript",
+			"version": "6.2.1 (build 12157)",
+			"license": "GNU LGPL 3",
+			"organizationName": "SonarSource and Eriks Nukis",
+			"editionBundled": false,
+			"homepageUrl": "http://redirect.sonarsource.com/plugins/javascript.html",
+			"issueTrackerUrl": "https://github.com/SonarSource/sonar-javascript/issues",
+			"implementationBuild": "3444def97744d3b811822b3a4bca74798de3ded1",
+			"updatedAt": 1598316730977,
+			"filename": "sonar-javascript-plugin-6.2.1.12157.jar",
+			"sonarLintSupported": true,
+			"hash": "52f5340dd05620cd162e2b9a45a57124"
+		},
+		{
+			"key": "web",
+			"name": "SonarHTML",
+			"description": "Code analyzer for HTML",
+			"version": "3.2 (build 2082)",
+			"license": "The Apache Software License, Version 2.0",
+			"organizationName": "SonarSource and Matthijs Galesloot",
+			"editionBundled": false,
+			"homepageUrl": "http://redirect.sonarsource.com/plugins/web.html",
+			"issueTrackerUrl": "https://jira.sonarsource.com/browse/SONARHTML",
+			"implementationBuild": "997a51b39c4d0a5399c73a8fb729030a69eb392b",
+			"updatedAt": 1598316730977,
+			"filename": "sonar-html-plugin-3.2.0.2082.jar",
+			"sonarLintSupported": true,
+			"hash": "298a75a167830bfe6c1a75bf3a08fe19"
+		},
+		{
+			"key": "cssfamily",
+			"name": "SonarCSS",
+			"description": "Code Analyzer for CSS",
+			"version": "1.2 (build 1325)",
+			"license": "GNU LGPL 3",
+			"organizationName": "SonarSource",
+			"organizationUrl": "http://www.sonarsource.com",
+			"editionBundled": false,
+			"homepageUrl": "http://redirect.sonarsource.com/plugins/css.html",
+			"issueTrackerUrl": "https://github.com/SonarSource/sonar-css/issues",
+			"implementationBuild": "8dc9fe17b6230c20715d3b4cb34e0b6d02151afd",
+			"updatedAt": 1598316730977,
+			"filename": "sonar-css-plugin-1.2.0.1325.jar",
+			"sonarLintSupported": false,
+			"hash": "26232e683c1debb38b15b6a4f0801e21"
+        }
+	]
+}

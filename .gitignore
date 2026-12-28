@@ -1,0 +1,15 @@
+/target/**
+/.idea/**
+/.classpath
+/.project
+/.settings/**
+/*.iml
+/**/*.out
+
+# OS generated files #
+######################
+.DS_Store?
+ehthumbs.db
+._*
+# Icon?
+Thumbs.db
